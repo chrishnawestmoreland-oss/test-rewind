@@ -1,0 +1,1 @@
+{"baseBranch":"main","extraTestPaths":[],"testCommand":"npm test","timeoutSeconds":300}
